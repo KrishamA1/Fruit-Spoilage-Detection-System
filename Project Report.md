@@ -1,9 +1,5 @@
-
 # Fruit Spoilage Detection System
-#
-#
-
-## Abastract
+## Abstract
 
 A fruit spoilage detection system is an approach to accurately identify and detect spoilage in various foods through image processing. Manual identification of fresh and rotten fruits are time consuming and prone to errors hampering efficient fruit supply chain management. The following project aims to develop a fruit spoilage detection system via a desktop application using Convolutional Neural Network (CNN) to accurately detect spoilage in various fruits. Vision algorithms, such as OpenCV, have been used to preprocess the image of the fruit. A CNN has been used to extract the features from fruit images, and SoftMax has been used to classify the images as fresh and rotten fruits. To further enhance the system’s accuracy, data augmentation techniques, such as image rotation and flipping, have been employed to increase the diversity of the training dataset. As a proof of concept, the performance of the fruit spoilage detection system was evaluated on a dataset of apples, bananas, oranges, and green grapes. The proposed system is beneficial for a wide range of users including consumers, vendors, and fruit industry professionals thereby promoting fruit safety, minimizing waste, and making informed decisions about the fruits they consume or sell. Our fruit spoilage detection system, leveraging advanced image pre-processing techniques and a robust CNN, has demonstrated good accuracy in identifying and classifying fresh and rotten fruits. 
 
@@ -30,28 +26,27 @@ The fruit spoilage detection system is very important in fruit and juice industr
 
 ## System Block Diagram
 
-![1](https://github.com/Alpha107/Fruit-Spoilage-Detection-System/assets/115240879/0ff11f5c-a608-42cd-8f88-ea415e531eed)
+![block-diagram](images/block-diagram.png)
 
 ## Flowchart
 
-![2](https://github.com/Alpha107/Fruit-Spoilage-Detection-System/assets/115240879/421a6115-5ebc-4df0-8002-9b9bc5bdf5d0)
+![flowchart](images/flowchart.png)
 
 
-## Model Peformance
+## Model Performance
 
-![3](https://github.com/Alpha107/Fruit-Spoilage-Detection-System/assets/115240879/5c69f469-f2e4-4699-9bff-232f3587f21f)
-![4](https://github.com/Alpha107/Fruit-Spoilage-Detection-System/assets/115240879/60f161cc-0520-428a-a386-603fd6e5524f)
-![5](https://github.com/Alpha107/Fruit-Spoilage-Detection-System/assets/115240879/883f5c91-3577-484a-8a1f-14b43ac61065)
+![performance-1](images/performance-1.png)
+![performance-2](images/performance-2.png)
+![performance-3](images/performance-3.png)
 
 
 ## Prediction Results
 
-![Screenshot 2024-05-11 211117](https://github.com/Alpha107/Fruit-Spoilage-Detection-System/assets/115240879/cc46f849-b6e2-4774-abf5-ea7d40764251)
-![Screenshot 2024-05-11 211105](https://github.com/Alpha107/Fruit-Spoilage-Detection-System/assets/115240879/94d16144-d25b-4899-afc0-f7f2c2322574)
+![prediction-1](images/prediction-1.png)
+![prediction-2](images/prediction-2.png)
 
 ## Desktop Application
-For the application, we used Tkinter that was very common and easy to build desktop application with. In application, we added button to add, capture, recapture and process image. We could use both interated webcam or an external webcam according to our requirement. Using the load button we could load a
-image for the system. Using capture and recapture button we could capture new images using our webcam. The process button is enabled only after a image is either loaded or captured. After clicking the process button, the corresponding prediction would be displayed on the application itself. 
+For the application, we used Tkinter that was very common and easy to build desktop application with. In application, we added button to add, capture, recapture and process image. We could use both integrated webcam or an external webcam according to our requirement. Using the load button we could load an image for the system. Using capture and recapture button we could capture new images using our webcam. The process button is enabled only after a image is either loaded or captured. After clicking the process button, the corresponding prediction would be displayed on the application itself. 
 
 ## Conclusion
 
